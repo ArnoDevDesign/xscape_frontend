@@ -161,7 +161,7 @@ export default function ProfileScreen({ navigation }) {
             .then(response => response.json())
             .then(data => {
                 if (data.result) {
-                    console.log("Avatar mis à jour avec succès !");
+                    console.log("✅ Avatar mis à jour avec succès !");
                     // setAvatarModalVisible(false);
                 } else {
                     console.log("Erreur mise à jour avatar", data.error);
@@ -183,7 +183,7 @@ export default function ProfileScreen({ navigation }) {
         <View style={styles.generalContainer}>
 
             <View style={styles.containerButtonLogOut}>
-                <TouchableOpacity onPress={()=>handleLogout()} style={styles.buttonLogOut}>
+                <TouchableOpacity onPress={() => handleLogout()} style={styles.buttonLogOut}>
                     <FontAwesome name='sign-out' size={30} color='#85CAE4' borderRadius='100' />
                 </TouchableOpacity>
             </View>
@@ -389,7 +389,7 @@ const styles = StyleSheet.create({
         // height: 80,
         justifyContent: 'center',
         alignItems: 'center',
-        textAlign: 'center', 
+        textAlign: 'center',
         color: '#009EBA',
         fontFamily: "Fustat-Bold.ttf",
         fontSize: 28,
